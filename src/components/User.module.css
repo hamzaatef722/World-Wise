@@ -32,3 +32,44 @@
   text-transform: uppercase;
   cursor: pointer;
 }
+
+/* ===== TABLET (≤ 900px) ===== */
+@media (max-width: 900px) {
+  .user {
+    position: fixed;
+    top: auto;
+    bottom: 2rem;
+    right: 2rem;
+    font-size: 1.4rem;
+    padding: 0.8rem 1.2rem;
+    gap: 1.2rem;
+  }
+
+  .user img {
+    height: 3.2rem;
+  }
+}
+
+/* ===== MOBILE (≤ 600px) ===== */
+@media (max-width: 600px) {
+  .user {
+    position: fixed;
+    top: auto;
+    bottom: 1.6rem;
+    right: 1.6rem;
+    font-size: 1.3rem;
+    padding: 0.6rem 1rem;
+    gap: 0.8rem;
+  }
+
+  .user img {
+    height: 2.8rem;
+  }
+
+  .user button {
+    padding: 0.4rem 0.8rem;
+    font-size: 1.1rem;
+  }
+}
+
+

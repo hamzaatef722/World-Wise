@@ -24,3 +24,32 @@
   flex-direction: column;
   gap: 0.5rem;
 }
+
+/* ===== TABLET (≤ 900px) ===== */
+@media (max-width: 900px) {
+  .login {
+    margin: 1.5rem;
+    padding: 2rem 3rem;
+  }
+
+  .form {
+    margin: 5rem auto;
+  }
+}
+
+/* ===== MOBILE (≤ 600px) ===== */
+@media (max-width: 600px) {
+  .login {
+    margin: 0;
+    padding: 2rem 1.6rem;
+    min-height: 100vh;
+  }
+
+  .form {
+    width: 100%;
+    padding: 2rem 1.6rem;
+    margin: 3rem auto;
+    border-radius: 5px;
+  }
+}
+

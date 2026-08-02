@@ -5,3 +5,22 @@
   display: flex;
   position: relative;
 }
+
+/* ===== TABLET (≤ 900px) ===== */
+@media (max-width: 900px) {
+  .app {
+    flex-direction: column;
+    padding: 1.6rem;
+    height: auto;
+    min-height: 100vh;
+    overflow-y: auto;
+  }
+}
+
+/* ===== MOBILE (≤ 600px) ===== */
+@media (max-width: 600px) {
+  .app {
+    padding: 0;
+  }
+}
+

@@ -32,3 +32,48 @@
 .product section a {
   margin-top: 2rem;
 }
+
+/* ===== TABLET (≤ 900px) ===== */
+@media (max-width: 900px) {
+  .product {
+    margin: 1.5rem;
+    padding: 2rem 3rem;
+  }
+
+  .product section {
+    width: 100%;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    margin: 4rem auto;
+  }
+
+  .product h2 {
+    font-size: 3.2rem;
+  }
+}
+
+/* ===== MOBILE (≤ 600px) ===== */
+@media (max-width: 600px) {
+  .product {
+    margin: 0;
+    padding: 2rem 2rem;
+    min-height: 100vh;
+  }
+
+  .product section {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    margin: 3rem auto;
+    width: 100%;
+  }
+
+  .product h2 {
+    font-size: 2.8rem;
+    margin-bottom: 2rem;
+  }
+
+  .product p {
+    font-size: 1.5rem;
+  }
+}
+
